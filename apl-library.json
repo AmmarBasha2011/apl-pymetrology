@@ -1,0 +1,20 @@
+{
+  "name": "pymetrology",
+  "package": "pymetrology",
+  "version": "1.0.0",
+  "title": "مكتبة pymetrology — مكتبة pymetrology للغة APL للغة APL",
+  "description": "مكتبة pymetrology للغة APL. كلمات عربية للغة APL تلف حزمة pymetrology.",
+  "entry": "pymetrology_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pymetrology"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pymetrology"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pymetrology"
+}
