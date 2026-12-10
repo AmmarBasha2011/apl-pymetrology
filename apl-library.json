@@ -3,7 +3,7 @@
  "package": "pymetrology",
  "version": "1.0.0",
  "title": "مكتبة pymetrology للغة APL",
- "description": "مكتبة pymetrology للغة APL. كلمات عربية للغة APL تلف حزمة pymetrology.",
+ "description": "توصيف قياسي لأجهزة التقاط البيانات بأسماء عربية: الضوضاء والمعايرة.",
  "entry": "pymetrology_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
